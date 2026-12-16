@@ -53,7 +53,7 @@ const CONFIG = {
   header: [
     { text: "Government of the People’s Republic of Bangladesh", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
     { text: "Prime Minister’s Office", top: 82, size: 24, color: "#22a73a", weight: "500", style: "normal", align: "center" },
-    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 18, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- TITLE ---------- */
@@ -74,7 +74,7 @@ const CONFIG = {
     top: 430,
     left: 112,
     introText: "Father's name: MD. HAFIZUR RAHMAN & Mother's name: NUR BANU BEGUM bearing National ID/Birth Registration no. 5556635331 for successful completion of the following competencies under National Skills Qualification Framework; NSQF (BNQF Level 1-6):",
-    introSize: 24, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
+    introSize: 18, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
     itemSize: 13, itemColor: "#222222", itemWeight: "550", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
