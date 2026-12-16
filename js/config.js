@@ -31,22 +31,22 @@ const CONFIG = {
 
   /* ---------- HEADER ---------- */
   header: [
-    { text: "Mandal Traders International", top: 78,  size: 24px, color: "#333333", weight: "500", style: "normal", align: "center" },
-    { text: "Independent Training Provider", top: 105, size: 32px, color: "#22a73a", weight: "500", style: "normal", align: "center" },
-    { text: "Independent Training Record",   top: 129, size: 24px, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "Mandal Traders International", top: 78,  size: 24, color: "#333333", weight: "500", style: "normal", align: "center" },
+    { text: "Independent Training Provider", top: 105, size: 32, color: "#22a73a", weight: "500", style: "normal", align: "center" },
+    { text: "Independent Training Record",   top: 129, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- TITLE ---------- */
   title: [
-    { text: "Independent Training Certificate",             top: 198, size: 40px, color: "#222222", weight: "700", style: "normal", align: "center" },
-    { text: "On",                                           top: 234, size: 28px, color: "#222222", weight: "500", style: "normal", align: "center" },
-    { text: "Food Processing, Internal introductory level", top: 258, size: 32px, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "Independent Training Certificate",             top: 198, size: 40, color: "#222222", weight: "700", style: "normal", align: "center" },
+    { text: "On",                                           top: 234, size: 28, color: "#222222", weight: "500", style: "normal", align: "center" },
+    { text: "Food Processing, Internal introductory level", top: 258, size: 32, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- STUDENT ---------- */
   student: [
-    { text: "is awarded to", top: 368, size: 24px, color: "#222222", weight: "500", style: "italic", align: "center" },
-    { text: "DEMO STUDENT",  top: 391, size: 32px, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "is awarded to", top: 368, size: 24, color: "#222222", weight: "500", style: "italic", align: "center" },
+    { text: "DEMO STUDENT",  top: 391, size: 32, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- COMPETENCY LIST ---------- */
@@ -54,7 +54,7 @@ const CONFIG = {
     top: 430,
     left: 112,
     introText: "For successful completion of the following independent training competencies:",
-    introSize: 24px, introColor: "#222222", introWeight: "700", introStyle: "italic", introGap: 22,
+    introSize: 24, introColor: "#222222", introWeight: "700", introStyle: "italic", introGap: 22,
 
     itemSize: 13, itemColor: "#222222", itemWeight: "400", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
@@ -81,8 +81,8 @@ const CONFIG = {
   footerLeft: {
     left: 96, top: 800, gap: 6,
     lines: [
-      { text: "Serial No. : DEMO-001",                       size: 16px, color: "#222222", weight: "500", style: "italic" },
-      { text: "Registration No : DEMO-REG-001",              size: 16px, color: "#222222", weight: "500", style: "italic" },
+      { text: "Serial No. : DEMO-001",                       size: 16, color: "#222222", weight: "500", style: "italic" },
+      { text: "Registration No : DEMO-REG-001",              size: 16, color: "#222222", weight: "500", style: "italic" },
       { text: "Result Published on : 15 December 2026",      size: 16, color: "#222222", weight: "500", style: "italic" },
       { text: "Valid until : 15 December 2029",              size: 16, color: "#222222", weight: "500", style: "italic" }
     ]
@@ -90,8 +90,8 @@ const CONFIG = {
   footerRight: {
     right: 96, top: 830, width: 240, gap: 8, align: "center",
     lines: [
-      { text: "Authorized representative", size: 16px, color: "#222222", weight: "500", style: "italic" },
-      { text: "Training Coordinator",      size: 20px, color: "#222222", weight: "500", style: "italic" }
+      { text: "Authorized representative", size: 16, color: "#222222", weight: "500", style: "italic" },
+      { text: "Training Coordinator",      size: 20, color: "#222222", weight: "500", style: "italic" }
     ]
   }
 };
