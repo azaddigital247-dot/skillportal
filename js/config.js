@@ -40,8 +40,8 @@ const CONFIG = {
       src: "/logo-2.png",
       right: 80,
       top: 4,
-      width: 30,
-      height: 65,
+      width: 40,
+      height: 85,
       borderColor: "#cccccc",
       fontSize: 10,
       color: "#777777"
