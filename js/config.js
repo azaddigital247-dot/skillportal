@@ -21,13 +21,33 @@ const CONFIG = {
     fontFamily: "Calibri, 'Segoe UI', Arial, sans-serif"
   },
 
-  /* ---------- LOGOS ----------
-     src: image path, jemon "assets/logos/logo1.png"
-     src khali ("") rakhle dashed placeholder box dekhabe */
+ 
+  /* ---------- LOGOS ---------- */
   logos: [
-    { label: "logo-1.png", src: "", left: 96,  top: 4, width: 86, height: 86, borderColor: "#cccccc", fontSize: 10, color: "#777777" },
-    { label: "logo-2.png", src: "", right: 96, top: 4, width: 86, height: 86, borderColor: "#cccccc", fontSize: 10, color: "#777777" }
+    {
+      label: "logo-1.png",
+      src: "/logo-1.png",
+      left: 96,
+      top: 4,
+      width: 86,
+      height: 86,
+      borderColor: "#cccccc",
+      fontSize: 10,
+      color: "#777777"
+    },
+    {
+      label: "logo-2.png",
+      src: "/logo-2.png",
+      right: 96,
+      top: 4,
+      width: 86,
+      height: 86,
+      borderColor: "#cccccc",
+      fontSize: 10,
+      color: "#777777"
+    }
   ],
+
 
   /* ---------- HEADER ---------- */
   header: [
