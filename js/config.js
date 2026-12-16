@@ -41,7 +41,7 @@ const CONFIG = {
       right: 80,
       top: 4,
       width: 40,
-      height: 85,
+      height: 110,
       borderColor: "#cccccc",
       fontSize: 10,
       color: "#777777"
