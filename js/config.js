@@ -54,9 +54,9 @@ const CONFIG = {
     top: 430,
     left: 112,
     introText: "For successful completion of the following independent training competencies:",
-    introSize: 24, introColor: "#222222", introWeight: "500", introStyle: "italic", introGap: 22,
+    introSize: 24, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
-    itemSize: 13, itemColor: "#222222", itemWeight: "600", itemStyle: "italic",
+    itemSize: 13, itemColor: "#222222", itemWeight: "550", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
 
     checkSymbol: "✓",
