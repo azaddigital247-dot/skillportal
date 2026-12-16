@@ -29,8 +29,8 @@ const CONFIG = {
       src: "/logo-1.png",
       left: 96,
       top: 4,
-      width: 86,
-      height: 86,
+      width: 55,
+      height: 55,
       borderColor: "#cccccc",
       fontSize: 10,
       color: "#777777"
@@ -40,8 +40,8 @@ const CONFIG = {
       src: "/logo-2.png",
       right: 96,
       top: 4,
-      width: 86,
-      height: 86,
+      width: 55,
+      height: 55,
       borderColor: "#cccccc",
       fontSize: 10,
       color: "#777777"
