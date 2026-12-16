@@ -40,7 +40,7 @@ const CONFIG = {
       src: "/logo-2.png",
       right: 80,
       top: 4,
-      width: 45,
+      width: 30,
       height: 50,
       borderColor: "#cccccc",
       fontSize: 10,
@@ -53,7 +53,7 @@ const CONFIG = {
   header: [
     { text: "Government of the People’s Republic of Bangladesh", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
     { text: "Prime Minister’s Office", top: 82, size: 24, color: "#22a73a", weight: "500", style: "normal", align: "center" },
-    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 24, color: "#222222", weight: "800", style: "normal", align: "center" }
   ],
 
   /* ---------- TITLE ---------- */
