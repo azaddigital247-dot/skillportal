@@ -51,29 +51,29 @@ const CONFIG = {
 
   /* ---------- HEADER ---------- */
   header: [
-    { text: "Mandal Traders International", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
-    { text: "Independent Training Provider", top: 82, size: 24, color: "#22a73a", weight: "500", style: "normal", align: "center" },
-    { text: "Independent Training Record",   top: 110, size: 18, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "Government of the People’s Republic of Bangladesh", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
+    { text: "Prime Minister’s Office", top: 82, size: 24, color: "#22a73a", weight: "500", style: "normal", align: "center" },
+    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 18, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- TITLE ---------- */
   title: [
-    { text: "Independent Training Certificate",             top: 198, size: 30, color: "#222222", weight: "700", style: "normal", align: "center" },
+    { text: "National Skills Certificate",             top: 198, size: 30, color: "#222222", weight: "700", style: "normal", align: "center" },
     { text: "On",                                           top: 234, size: 21, color: "#222222", weight: "500", style: "normal", align: "center" },
-    { text: "Food Processing, Internal introductory level", top: 258, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "Food Processing, Level-2", top: 258, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- STUDENT ---------- */
   student: [
     { text: "is awarded to", top: 368, size: 18, color: "#222222", weight: "500", style: "italic", align: "center" },
-    { text: "DEMO STUDENT",  top: 391, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "ABUL KALAM AZAD",  top: 391, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- COMPETENCY LIST ---------- */
   competencies: {
     top: 430,
     left: 112,
-    introText: "For successful completion of the following independent training competencies:",
+    introText: "Father's name: MD. HAFIZUR RAHMAN & Mother's name: NUR BANU BEGUM bearing National ID/Birth Registration no. 5556635331 for successful completion of the following competencies under National Skills Qualification Framework; NSQF (BNQF Level 1-6):",
     introSize: 24, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
     itemSize: 13, itemColor: "#222222", itemWeight: "550", itemStyle: "italic",
@@ -101,17 +101,17 @@ const CONFIG = {
   footerLeft: {
     left: 96, top: 800, gap: 6,
     lines: [
-      { text: "Serial No. : DEMO-001",                       size: 12, color: "#222222", weight: "500", style: "italic" },
-      { text: "Registration No : DEMO-REG-001",              size: 12, color: "#222222", weight: "500", style: "italic" },
-      { text: "Result Published on : 15 December 2026",      size: 12, color: "#222222", weight: "500", style: "italic" },
-      { text: "Valid until : 15 December 2029",              size: 12, color: "#222222", weight: "500", style: "italic" }
+      { text: "Serial No. : NSC-AF-FP-L2-005016",                       size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Registration No : REG-AF-FP-L2-005655",              size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Result Published on : 25-07-2026",      size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Valid until : 24-07-2031",              size: 12, color: "#222222", weight: "500", style: "italic" }
     ]
   },
   footerRight: {
     right: 96, top: 830, width: 240, gap: 8, align: "center",
     lines: [
-      { text: "Authorized representative", size: 12, color: "#222222", weight: "500", style: "italic" },
-      { text: "Training Coordinator",      size: 15, color: "#222222", weight: "700", style: "italic" }
+      { text: "Dr. Nazneen Kawshar Chowdhury", size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Executive Chairman (Secretary)",      size: 15, color: "#222222", weight: "700", style: "italic" }
     ]
   }
 };
