@@ -21,3 +21,8 @@ body { margin: 0; background: #ffffff; font-family: Calibri, "Segoe UI", Arial, 
     .page { margin: 0; zoom: 1; }
     @page { size: A4; margin: 0; }
 }
+.footer-left-row {
+    display: grid;
+    grid-template-columns: 160px 10px 1fr;
+    align-items: baseline;
+}
