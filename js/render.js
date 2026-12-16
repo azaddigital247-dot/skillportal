@@ -76,18 +76,50 @@ function renderCertificate() {
   });
   page.appendChild(list);
 
-  // Footers
-  const footer = (cfg, css) => {
-    const d = el("div", Object.assign({ position: "absolute", top: px(cfg.top) }, css));
-    cfg.lines.forEach((l, i) => d.appendChild(el("div", {
-      fontSize: px(l.size), color: l.color, fontWeight: l.weight,
-      fontStyle: l.style, marginTop: i ? px(cfg.gap) : "0"
-    }, l.text)));
-    page.appendChild(d);
-  };
-  footer(C.footerLeft, { left: px(C.footerLeft.left) });
-  footer(C.footerRight, {
-    right: px(C.footerRight.right), width: px(C.footerRight.width),
-    textAlign: C.footerRight.align
+  
+// Footers
+const footer = (cfg, css, isLeft = false) => {
+  const d = el("div", Object.assign({
+    position: "absolute",
+    top: px(cfg.top)
+  }, css));
+
+  cfg.lines.forEach((l, i) => {
+    const row = el("div", {
+      fontSize: px(l.size),
+      color: l.color,
+      fontWeight: l.weight,
+      fontStyle: l.style,
+      marginTop: i ? px(cfg.gap) : "0"
+    });
+
+    if (isLeft && l.text.includes(":")) {
+      row.className = "footer-left-row";
+
+      const index = l.text.indexOf(":");
+      const label = l.text.slice(0, index).trim();
+      const value = l.text.slice(index + 1).trim();
+
+      row.appendChild(el("span", {}, label));
+      row.appendChild(el("span", {}, ":"));
+      row.appendChild(el("span", {}, value));
+    } else {
+      row.textContent = l.text;
+    }
+
+    d.appendChild(row);
   });
+
+  page.appendChild(d);
+};
+
+footer(C.footerLeft, {
+  left: px(C.footerLeft.left)
+}, true);
+
+footer(C.footerRight, {
+  right: px(C.footerRight.right),
+  width: px(C.footerRight.width),
+  textAlign: C.footerRight.align
+});
 }
