@@ -27,7 +27,7 @@ const CONFIG = {
     {
       label: "logo-1.png",
       src: "/logo-1.png",
-      left: 96,
+      left: 80,
       top: 4,
       width: 50,
       height: 50,
@@ -38,7 +38,7 @@ const CONFIG = {
     {
       label: "logo-2.png",
       src: "/logo-2.png",
-      right: 96,
+      right: 80,
       top: 4,
       width: 50,
       height: 50,
