@@ -23,6 +23,6 @@ body { margin: 0; background: #ffffff; font-family: Calibri, "Segoe UI", Arial, 
 }
 .footer-left-row {
     display: grid;
-    grid-template-columns: 160px 10px 1fr;
+    grid-template-columns: 106px 6px 1fr;
     align-items: baseline;
 }
