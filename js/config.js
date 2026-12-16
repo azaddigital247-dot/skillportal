@@ -56,7 +56,7 @@ const CONFIG = {
     introText: "For successful completion of the following independent training competencies:",
     introSize: 24, introColor: "#222222", introWeight: "500", introStyle: "italic", introGap: 22,
 
-    itemSize: 13, itemColor: "#222222", itemWeight: "500", itemStyle: "italic",
+    itemSize: 13, itemColor: "#222222", itemWeight: "600", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
 
     checkSymbol: "✓",
@@ -81,16 +81,16 @@ const CONFIG = {
   footerLeft: {
     left: 96, top: 800, gap: 6,
     lines: [
-      { text: "Serial No. : DEMO-001",                       size: 12, color: "#222222", weight: "550", style: "italic" },
-      { text: "Registration No : DEMO-REG-001",              size: 12, color: "#222222", weight: "550", style: "italic" },
-      { text: "Result Published on : 15 December 2026",      size: 12, color: "#222222", weight: "550", style: "italic" },
-      { text: "Valid until : 15 December 2029",              size: 12, color: "#222222", weight: "550", style: "italic" }
+      { text: "Serial No. : DEMO-001",                       size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Registration No : DEMO-REG-001",              size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Result Published on : 15 December 2026",      size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Valid until : 15 December 2029",              size: 12, color: "#222222", weight: "500", style: "italic" }
     ]
   },
   footerRight: {
     right: 96, top: 830, width: 240, gap: 8, align: "center",
     lines: [
-      { text: "Authorized representative", size: 12, color: "#222222", weight: "550", style: "italic" },
+      { text: "Authorized representative", size: 12, color: "#222222", weight: "500", style: "italic" },
       { text: "Training Coordinator",      size: 15, color: "#222222", weight: "700", style: "italic" }
     ]
   }
