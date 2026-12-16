@@ -79,7 +79,7 @@ const CONFIG = {
 
   /* ---------- FOOTER ---------- */
   footerLeft: {
-    left: 96, top: 740, gap: 6,
+    left: 96, top: 800, gap: 6,
     lines: [
       { text: "Serial No. : DEMO-001",                       size: 10, color: "#222222", weight: "400", style: "italic" },
       { text: "Registration No : DEMO-REG-001",              size: 10, color: "#222222", weight: "400", style: "italic" },
