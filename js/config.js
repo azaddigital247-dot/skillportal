@@ -51,7 +51,7 @@ const CONFIG = {
 
   /* ---------- HEADER ---------- */
   header: [
-    { text: "Mandal Traders International", top: 78,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
+    { text: "Mandal Traders International", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
     { text: "Independent Training Provider", top: 100, size: 24, color: "#22a73a", weight: "500", style: "normal", align: "center" },
     { text: "Independent Training Record",   top: 128, size: 18, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
