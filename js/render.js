@@ -12,7 +12,7 @@ function renderCertificate() {
     return e;
   };
 
-  page.style.width = px(C.page.width);
+  page.style.width = "100%";
   page.style.height = px(C.page.height);
   page.style.background = C.page.background;
   page.style.fontFamily = C.page.fontFamily;
