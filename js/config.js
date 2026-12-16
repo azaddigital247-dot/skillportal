@@ -88,7 +88,7 @@ const CONFIG = {
     ]
   },
   footerRight: {
-    right: 96, top: 750, width: 240, gap: 8, align: "center",
+    right: 96, top: 850, width: 240, gap: 8, align: "center",
     lines: [
       { text: "Authorized representative", size: 12, color: "#222222", weight: "400", style: "italic" },
       { text: "Training Coordinator",      size: 12, color: "#222222", weight: "400", style: "italic" }
