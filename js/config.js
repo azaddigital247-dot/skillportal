@@ -15,7 +15,7 @@ const CONFIG = {
 
   /* ---------- PAGE ---------- */
   page: {
-    width: 794,
+    width: 820,
     height: 1123,
     background: "#ffffff",
     fontFamily: "Calibri, 'Segoe UI', Arial, sans-serif"
