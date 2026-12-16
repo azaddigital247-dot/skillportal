@@ -72,7 +72,7 @@ const CONFIG = {
   /* ---------- COMPETENCY LIST ---------- */
   competencies: {
     top: 430,
-    left: 112,
+    left: 100,
     introText: "Father's name: MD. HAFIZUR RAHMAN & Mother's name: NUR BANU BEGUM bearing National ID/Birth Registration no. 5556635331 for successful completion of the following competencies under National Skills Qualification Framework; NSQF (BNQF Level 1-6):",
     introSize: 18, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
