@@ -56,12 +56,12 @@ const CONFIG = {
     introText: "For successful completion of the following independent training competencies:",
     introSize: 24, introColor: "#222222", introWeight: "500", introStyle: "italic", introGap: 22,
 
-    itemSize: 13, itemColor: "#222222", itemWeight: "400", itemStyle: "italic",
+    itemSize: 13, itemColor: "#222222", itemWeight: "500", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
 
     checkSymbol: "✓",
     checkBoxSize: 18, checkSize: 14, checkColor: "#111111",
-    checkBorderColor: "#222222", checkBorderWidth: 1.5, checkRadius: 3,
+    checkBorderColor: "#222222", checkBorderWidth: 2.0, checkRadius: 3,
     textGap: 12,
 
     // Item add/remove: ekta line add ba delete korun
