@@ -72,9 +72,9 @@ const CONFIG = {
   /* ---------- COMPETENCY LIST ---------- */
   competencies: {
     top: 430,
-    left: 100,
+    left: 135,
     introText: "Father's name: MD. HAFIZUR RAHMAN & Mother's name: NUR BANU BEGUM bearing National ID/Birth Registration no. 5556635331 for successful completion of the following competencies under National Skills Qualification Framework; NSQF (BNQF Level 1-6):",
-    introSize: 18, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
+    introSize: 16, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
     itemSize: 13, itemColor: "#222222", itemWeight: "550", itemStyle: "italic",
     itemGap: 26,                 // dui item er majher doori
