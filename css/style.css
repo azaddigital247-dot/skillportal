@@ -176,3 +176,15 @@ body {
         transform: none !important;
     }
 }
+/* MOBILE FIXED RATIO 250:313 */
+
+@media screen and (max-width: 768px) {
+    .page {
+        width: 100% !important;
+        aspect-ratio: 250 / 313;
+        height: auto !important;
+        margin: 0 auto !important;
+        transform: none !important;
+        box-sizing: border-box;
+    }
+}
