@@ -531,12 +531,12 @@ body {
     /* Competency List থেকে Footer Left */
     .page .footer-left {
         margin-top: 100px !important;
-        margin-bottom: 150px !important;
+        margin-bottom: 400px !important;
     }
 
     /* Footer Right */
     .page .footer-right {
-        margin-top: 150 !important;
+        margin-top: 400 !important;
     }
 
 }
