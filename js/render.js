@@ -124,9 +124,12 @@ footer(C.footerRight, {
 }); 
 
 function adjustMobilePageHeight() {
+    page.style.transform = "none";
+    page.style.transformOrigin = "top center";
     page.style.height = px(C.page.height);
 
     if (window.matchMedia("screen and (max-width: 768px)").matches) {
+
         let maxBottom = 0;
 
         Array.from(page.children).forEach(e => {
@@ -136,14 +139,22 @@ function adjustMobilePageHeight() {
             );
         });
 
-        const scale =
-            page.getBoundingClientRect().width / page.offsetWidth;
+        const zoom = page.getBoundingClientRect().width
+            / page.offsetWidth || 1;
 
-        page.style.height = px(maxBottom + 20 / scale);
+        page.style.height = px(maxBottom + 20 / zoom);
+
+        const actualHeight = page.getBoundingClientRect().height;
+
+        const screenHeight = window.visualViewport
+            ? window.visualViewport.height
+            : window.innerHeight;
+
+        const scaleY = screenHeight / actualHeight;
+
+        page.style.transform = `scaleY(${scaleY})`;
     }
 }
-
-requestAnimationFrame(adjustMobilePageHeight);
 
 window.addEventListener("resize", adjustMobilePageHeight);
 
