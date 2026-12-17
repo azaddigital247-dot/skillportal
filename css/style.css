@@ -146,3 +146,16 @@ body {
         min-height: calc(100dvh / min(1.5, calc(100vw / 794px)));
     }
 }
+@media screen and (max-width: 768px) {
+    .responsive-page {
+        display: flex;
+        flex-direction: column;
+        min-height: 100dvh;
+        box-sizing: border-box;
+        padding-bottom: 20px;
+    }
+
+    .responsive-footer {
+        margin-top: auto;
+    }
+}
