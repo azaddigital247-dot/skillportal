@@ -25,8 +25,8 @@ const CONFIG = {
   /* ---------- LOGOS ---------- */
   logos: [
     {
-      label: "Mandal Logo-1.png",
-      src: "/Mandal Logo-1.png",
+      label: "logo-1.png",
+      src: "/logo-1.png",
       left: 80,
       top: 4,
       width: 50,
