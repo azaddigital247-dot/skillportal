@@ -125,19 +125,14 @@ footer(C.footerRight, {
 
 function adjustMobilePageHeight() {
     page.style.transform = "none";
-    page.style.transformOrigin = "top center";
     page.style.height = px(C.page.height);
 
-    if (window.matchMedia("screen and (max-width: 768px)").matches) {
-
-        let maxBottom = 0;
-
-        Array.from(page.children).forEach(e => {
-            maxBottom = Math.max(
-                maxBottom,
-                e.offsetTop + e.offsetHeight
-            );
-        });
+    if (window.matchMedia(
+        "screen and (max-width: 768px)"
+    ).matches) {
+        page.style.height = "auto";
+    }
+}
 
         const zoom = page.getBoundingClientRect().width
             / page.offsetWidth || 1;
