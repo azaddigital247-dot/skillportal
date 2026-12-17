@@ -1,8 +1,16 @@
 
-/* Layout and Mobile Responsive CSS */
+/* =========================================================
+   CERTIFICATE STYLE
+   Desktop: Preserve existing design
+   Mobile: Responsive vertical layout
+   ========================================================= */
 
 :root {
     color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 body {
@@ -29,6 +37,8 @@ body {
 .toolbar button:hover {
     background: #1c8a30;
 }
+
+/* ================= DESKTOP ================= */
 
 .page {
     background: #fff;
@@ -77,7 +87,7 @@ body {
     align-items: baseline;
 }
 
-/* AUTOMATIC RESPONSIVE SCALING */
+/* Desktop automatic scaling */
 
 @media screen {
     .page {
@@ -85,9 +95,20 @@ body {
     }
 }
 
-/* MOBILE AND TABLET */
+/* ================= MOBILE ================= */
 
 @media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow-x: hidden;
+        background: #ffffff !important;
+    }
+
     .toolbar {
         padding: 8px;
     }
@@ -96,95 +117,239 @@ body {
         font-size: 14px;
     }
 
+    /* Mobile certificate page */
+
     .page {
-        margin: 0 auto 10px;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 auto !important;
+        padding: 92px 24px 40px !important;
+
+        zoom: 1 !important;
+        transform: none !important;
+        aspect-ratio: auto !important;
+
+        position: relative;
+        overflow: visible !important;
+        box-sizing: border-box;
+    }
+
+    /* Logos */
+
+    .logo {
+        top: 14px !important;
+        width: 48px !important;
+        height: 56px !important;
+    }
+
+    .logo:first-of-type {
+        left: 22px !important;
+    }
+
+    /* Header */
+
+    .block.header-line {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100%;
+        text-align: center !important;
+    }
+
+    .header-line.header-1 {
+        font-size: 17px !important;
+        line-height: 1.3 !important;
+        font-weight: 500 !important;
+        margin-bottom: 5px;
+    }
+
+    .header-line.header-2 {
+        font-size: 23px !important;
+        line-height: 1.3 !important;
+        font-weight: 600 !important;
+        margin-bottom: 5px;
+    }
+
+    .header-line.header-3 {
+        font-size: 21px !important;
+        line-height: 1.3 !important;
+        font-weight: 700 !important;
+        margin-bottom: 45px;
+    }
+
+    /* Certificate title */
+
+    .block.title-line {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100%;
+        text-align: center !important;
+    }
+
+    .title-line.title-1 {
+        font-size: 34px !important;
+        line-height: 1.15 !important;
+        font-weight: 700 !important;
+        margin-bottom: 15px;
+    }
+
+    .title-line.title-2 {
+        font-size: 25px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 10px;
+    }
+
+    .title-line.title-3 {
+        font-size: 27px !important;
+        line-height: 1.25 !important;
+        font-weight: 700 !important;
+        margin-bottom: 90px;
+    }
+
+    /* Student information */
+
+    .block.student-line {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100%;
+        text-align: center !important;
+    }
+
+    .student-line.student-1 {
+        font-size: 21px !important;
+        line-height: 1.4 !important;
+        margin-bottom: 10px;
+    }
+
+    .student-line.student-2 {
+        font-size: 28px !important;
+        line-height: 1.3 !important;
+        font-weight: 700 !important;
+        margin-bottom: 32px;
+    }
+
+    /* Competencies */
+
+    .competency-list {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100%;
+        margin: 0 !important;
+    }
+
+    .competency-intro {
+        font-size: 19px !important;
+        line-height: 1.45 !important;
+        margin-bottom: 34px !important;
+        text-align: left;
+    }
+
+    .competency-row {
+        display: flex;
+        align-items: flex-start;
+        height: auto !important;
+        min-height: 0 !important;
+        margin-bottom: 18px;
+        gap: 14px;
+    }
+
+    .competency-checkbox {
+        width: 23px !important;
+        height: 23px !important;
+        min-width: 23px !important;
+        margin-right: 0 !important;
+        margin-top: 3px;
+        font-size: 16px !important;
+    }
+
+    .competency-text {
+        flex: 1;
+        min-width: 0;
+        font-size: 18px !important;
+        line-height: 1.45 !important;
+        font-weight: 500 !important;
+    }
+
+    /* Footer left */
+
+    .footer-left {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100% !important;
+        margin-top: 65px;
+        margin-bottom: 70px;
+    }
+
+    .footer-left-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 8px minmax(0, 1.1fr);
+        align-items: baseline;
+        column-gap: 5px;
+        font-size: 16px !important;
+        line-height: 1.45;
+        margin-bottom: 12px !important;
+    }
+
+    .footer-left-row span {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Footer right / Signature */
+
+    .footer-right {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        left: auto !important;
+        width: 100% !important;
+        margin: 0 auto !important;
+        text-align: center !important;
+    }
+
+    .footer-right div {
+        font-size: 17px !important;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    /* Print-related mobile protection */
+
+    .page img {
+        max-width: 100%;
     }
 }
 
-/* PRINT SETTINGS */
+/* ================= PRINT ================= */
 
 @media print {
+
     body {
         background: #fff;
     }
 
     .no-print {
-        display: none;
+        display: none !important;
     }
 
     .page {
         margin: 0;
         zoom: 1;
+        transform: none !important;
     }
 
     @page {
         size: A4;
         margin: 0;
-    }
-}
-
-/* Mobile Footer Right Alignment */
-
-@media screen and (max-width: 768px) {
-    .footer-right {
-        top: 850px !important;
-    }
-}
-/* MOBILE FULL SCREEN VIEW */
-
-@media screen and (max-width: 768px) {
-    html, body {
-        margin: 0 !important;
-        padding: 0 !important;
-        background: #ffffff !important;
-    }
-
-    .page {
-        margin-bottom: 0 !important;
-        outline: none !important;
-    }
-}
-@media screen and (max-width: 768px) {
-    html, body {
-        margin: 0 !important;
-        padding: 0 !important;
-        min-height: 0 !important;
-        height: auto !important;
-    }
-
-    .page {
-        margin: 0 auto !important;
-        min-height: 0 !important;
-    }
-}
-
-@media screen and (max-width: 768px) {
-    html, body {
-        margin: 0 !important;
-        padding: 0 !important;
-        overflow-x: hidden;
-    }
-
-    .page {
-        margin: 0 auto !important;
-        transform-origin: top center;
-    }
-}
-
-@media print {
-    .page {
-        transform: none !important;
-    }
-}
-/* MOBILE FIXED RATIO 250:313 */
-
-@media screen and (max-width: 768px) {
-    .page {
-        width: 100% !important;
-        aspect-ratio: 250 / 313;
-        height: auto !important;
-        margin: 0 auto !important;
-        transform: none !important;
-        box-sizing: border-box;
     }
 }
