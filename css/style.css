@@ -145,15 +145,15 @@ body {
     }
 }
 @media screen and (max-width: 768px) {
-    .responsive-page {
-        display: flex;
-        flex-direction: column;
-        min-height: 100dvh;
-        box-sizing: border-box;
-        padding-bottom: 20px;
+    html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: 0 !important;
+        height: auto !important;
     }
 
-    .responsive-footer {
-        margin-top: auto;
+    .page {
+        margin: 0 auto !important;
+        min-height: 0 !important;
     }
 }
