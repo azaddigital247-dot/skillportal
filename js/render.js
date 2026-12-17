@@ -136,7 +136,7 @@ footer(C.footerRight, {
             );
         });
 
-        page.style.height = px(maxBottom + 40);
+        page.style.height = px(maxBottom + 10);
     }
 }
 
