@@ -123,39 +123,3 @@ footer(C.footerRight, {
   textAlign: C.footerRight.align
 }); 
 
-function adjustMobilePageHeight() {
-    page.style.transform = "none";
-    page.style.height = px(C.page.height);
-
-    if (window.matchMedia(
-        "screen and (max-width: 768px)"
-    ).matches) {
-        page.style.height = "auto";
-    }
-}
-
-        const zoom = page.getBoundingClientRect().width
-            / page.offsetWidth || 1;
-
-        page.style.height = px(maxBottom + 20 / zoom);
-
-        const actualHeight = page.getBoundingClientRect().height;
-
-        const screenHeight = window.visualViewport
-            ? window.visualViewport.height
-            : window.innerHeight;
-
-        const scaleY = screenHeight / actualHeight;
-
-        page.style.transform = `scaleY(${scaleY})`;
-    }
-}
-
-window.addEventListener("resize", adjustMobilePageHeight);
-
-window.addEventListener("beforeprint", () => {
-    page.style.height = px(C.page.height);
-});
-
-window.addEventListener("afterprint", adjustMobilePageHeight);
-}
