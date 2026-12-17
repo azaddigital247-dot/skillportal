@@ -122,4 +122,5 @@ footer(C.footerRight, {
   width: px(C.footerRight.width),
   textAlign: C.footerRight.align
 }); 
+}
 
