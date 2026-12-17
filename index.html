@@ -23,6 +23,22 @@
     <meta name="twitter:description" content="&#8203;">
 
     <link rel="stylesheet" href="css/style.css">
+    <!-- AUTO ADD VERSION TO URL -->
+<script>
+(function () {
+    const url = new URL(window.location.href);
+
+    if (!url.searchParams.has("v")) {
+        url.searchParams.set("v", "2");
+
+        window.history.replaceState(
+            null,
+            "",
+            url.pathname + url.search + url.hash
+        );
+    }
+})();
+</script>
 </head>
 
 <body>
