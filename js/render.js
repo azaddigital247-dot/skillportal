@@ -123,20 +123,23 @@ footer(C.footerRight, {
   textAlign: C.footerRight.align
 }); 
 
-  function adjustMobilePageHeight() {
+function adjustMobilePageHeight() {
     page.style.height = px(C.page.height);
 
     if (window.matchMedia("screen and (max-width: 768px)").matches) {
         let maxBottom = 0;
 
-        Array.from(page.children).forEach(el => {
+        Array.from(page.children).forEach(e => {
             maxBottom = Math.max(
                 maxBottom,
-                el.offsetTop + el.offsetHeight
+                e.offsetTop + e.offsetHeight
             );
         });
 
-        page.style.height = px(maxBottom + 10);
+        const scale =
+            page.getBoundingClientRect().width / page.offsetWidth;
+
+        page.style.height = px(maxBottom + 20 / scale);
     }
 }
 
