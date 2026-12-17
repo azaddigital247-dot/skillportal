@@ -525,3 +525,20 @@ body {
     }
 }
 
+/* MOBILE SECTION GAP CONTROL */
+@media screen and (max-width: 768px) {
+
+    /* Competency List থেকে Footer Left */
+    .page .footer-left {
+        margin-top: 100px !important;
+        margin-bottom: 110px !important;
+    }
+
+    /* Footer Right */
+    .page .footer-right {
+        margin-top: 100 !important;
+    }
+
+}
+
+
