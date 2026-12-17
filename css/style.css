@@ -449,3 +449,79 @@ body {
         text-align: center !important;
     }
 }
+
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .page .header-line.header-1 {
+        font-size: 19px !important;
+        line-height: 1.4 !important;
+    }
+
+    .page .header-line.header-2 {
+        font-size: 25px !important;
+        line-height: 1.4 !important;
+    }
+
+    .page .header-line.header-3 {
+        font-size: 24px !important;
+        line-height: 1.4 !important;
+    }
+
+    /* CERTIFICATE TITLE */
+    .page .title-line.title-1 {
+        font-size: 38px !important;
+        line-height: 1.2 !important;
+        font-weight: 700 !important;
+    }
+
+    .page .title-line.title-2 {
+        font-size: 27px !important;
+        line-height: 1.4 !important;
+    }
+
+    .page .title-line.title-3 {
+        font-size: 30px !important;
+        line-height: 1.3 !important;
+        font-weight: 700 !important;
+    }
+
+    /* STUDENT */
+    .page .student-line.student-1 {
+        font-size: 23px !important;
+        line-height: 1.4 !important;
+    }
+
+    .page .student-line.student-2 {
+        font-size: 32px !important;
+        line-height: 1.3 !important;
+        font-weight: 700 !important;
+    }
+
+    /* COMPETENCY INTRO */
+    .page .competency-intro {
+        font-size: 21px !important;
+        line-height: 1.5 !important;
+        font-style: italic !important;
+    }
+
+    /* COMPETENCY ITEMS */
+    .page .competency-text {
+        font-size: 19px !important;
+        line-height: 1.5 !important;
+        font-style: italic !important;
+    }
+
+    /* FOOTER */
+    .page .footer-left-row {
+        font-size: 18px !important;
+        line-height: 1.5 !important;
+    }
+
+    .page .footer-right div {
+        font-size: 19px !important;
+        line-height: 1.5 !important;
+    }
+}
+
