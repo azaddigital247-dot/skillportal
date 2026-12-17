@@ -137,13 +137,11 @@ body {
         margin: 0 !important;
         padding: 0 !important;
         background: #ffffff !important;
-        min-height: 100dvh;
     }
 
     .page {
         margin-bottom: 0 !important;
         outline: none !important;
-        min-height: calc(100dvh / min(1.5, calc(100vw / 794px)));
     }
 }
 @media screen and (max-width: 768px) {
