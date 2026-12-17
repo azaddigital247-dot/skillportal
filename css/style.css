@@ -123,3 +123,10 @@ body {
     }
 }
 
+/* Mobile Footer Right Alignment */
+
+@media screen and (max-width: 768px) {
+    .footer-right {
+        top: 850px !important;
+    }
+}
