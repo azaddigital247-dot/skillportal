@@ -130,3 +130,17 @@ body {
         top: 850px !important;
     }
 }
+/* Mobile Bottom Space Test */
+
+@media screen and (max-width: 768px) {
+    html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #e5e5e5 !important;
+    }
+
+    .page {
+        margin-bottom: 0 !important;
+        outline: 1px solid red;
+    }
+}
