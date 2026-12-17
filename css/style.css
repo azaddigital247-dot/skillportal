@@ -157,3 +157,22 @@ body {
         min-height: 0 !important;
     }
 }
+
+@media screen and (max-width: 768px) {
+    html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow-x: hidden;
+    }
+
+    .page {
+        margin: 0 auto !important;
+        transform-origin: top center;
+    }
+}
+
+@media print {
+    .page {
+        transform: none !important;
+    }
+}
