@@ -121,5 +121,32 @@ footer(C.footerRight, {
   right: px(C.footerRight.right),
   width: px(C.footerRight.width),
   textAlign: C.footerRight.align
+}); 
+
+  function adjustMobilePageHeight() {
+    page.style.height = px(C.page.height);
+
+    if (window.matchMedia("screen and (max-width: 768px)").matches) {
+        let maxBottom = 0;
+
+        Array.from(page.children).forEach(el => {
+            maxBottom = Math.max(
+                maxBottom,
+                el.offsetTop + el.offsetHeight
+            );
+        });
+
+        page.style.height = px(maxBottom + 40);
+    }
+}
+
+requestAnimationFrame(adjustMobilePageHeight);
+
+window.addEventListener("resize", adjustMobilePageHeight);
+
+window.addEventListener("beforeprint", () => {
+    page.style.height = px(C.page.height);
 });
+
+window.addEventListener("afterprint", adjustMobilePageHeight);
 }
