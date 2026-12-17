@@ -361,6 +361,6 @@ body {
 
     /* Logo সরানোর পর উপরের ফাঁকা জায়গা কমানো */
     .page {
-        padding-top: 35px !important;
+        padding-top: 50px !important;
     }
 }
