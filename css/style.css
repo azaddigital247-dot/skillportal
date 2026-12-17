@@ -130,17 +130,19 @@ body {
         top: 850px !important;
     }
 }
-/* Final Mobile Page Settings */
+/* MOBILE FULL SCREEN VIEW */
 
 @media screen and (max-width: 768px) {
     html, body {
         margin: 0 !important;
         padding: 0 !important;
-        background: #e5e5e5 !important;
+        background: #ffffff !important;
+        min-height: 100dvh;
     }
 
     .page {
         margin-bottom: 0 !important;
         outline: none !important;
+        min-height: calc(100dvh / min(1.5, calc(100vw / 794px)));
     }
 }
