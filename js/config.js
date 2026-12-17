@@ -51,14 +51,14 @@ const CONFIG = {
 
   /* ---------- HEADER ---------- */
   header: [
-    { text: "Mandal Traders International", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
-    { text: "Mandal Traders International", top: 82, size: 24, color: "#22a73a", weight: "600", style: "normal", align: "center" },
-    { text: "Mandal Traders International",   top: 110, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "Government of the People’s Republic of Bangladesh", top: 60,  size: 18, color: "#333333", weight: "500", style: "normal", align: "center" },
+    { text: "Prime Minister’s Office", top: 82, size: 24, color: "#22a73a", weight: "600", style: "normal", align: "center" },
+    { text: "National Skills Development Authority (NSDA)",   top: 110, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- TITLE ---------- */
   title: [
-    { text: "Skills Certificate",             top: 198, size: 30, color: "#222222", weight: "700", style: "normal", align: "center" },
+    { text: "National Skills Certificate",             top: 198, size: 30, color: "#222222", weight: "700", style: "normal", align: "center" },
     { text: "On",                                           top: 234, size: 21, color: "#222222", weight: "500", style: "normal", align: "center" },
     { text: "Food Processing, Level-2", top: 258, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
@@ -73,7 +73,7 @@ const CONFIG = {
   competencies: {
     top: 430,
     left: 110,
-    introText: "for successful completion of the following competencies under Skills Qualification",
+    introText: "Father's name: MD. HAFIZUR RAHMAN & Mother's name: NUR BANU BEGUM bearing National ID/Birth Registration no. 5556635331 for successful completion of the following competencies under National Skills Qualification Framework; NSQF (BNQF Level 1-6)",
     introSize: 16, introColor: "#222222", introWeight: "550", introStyle: "italic", introGap: 22,
 
     itemSize: 13, itemColor: "#222222", itemWeight: "550", itemStyle: "italic",
@@ -110,8 +110,8 @@ const CONFIG = {
   footerRight: {
     right: 96, top: 830, width: 240, gap: 8, align: "center",
     lines: [
-      { text: "Mandal Traders International", size: 12, color: "#222222", weight: "500", style: "italic" },
-      { text: "Mandal Traders International)",      size: 15, color: "#222222", weight: "700", style: "italic" }
+      { text: "Dr. Nazneen Kawshar Chowdhury", size: 12, color: "#222222", weight: "500", style: "italic" },
+      { text: "Executive Chairman (Secretary)",      size: 15, color: "#222222", weight: "700", style: "italic" }
     ]
   }
 };
