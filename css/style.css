@@ -353,3 +353,14 @@ body {
         margin: 0;
     }
 }
+/* MOBILE: HIDE ALL LOGOS */
+@media screen and (max-width: 768px) {
+    .page .logo {
+        display: none !important;
+    }
+
+    /* Logo সরানোর পর উপরের ফাঁকা জায়গা কমানো */
+    .page {
+        padding-top: 35px !important;
+    }
+}
