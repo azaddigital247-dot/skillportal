@@ -36,8 +36,8 @@ const CONFIG = {
       color: "#777777"
     },
     {
-      label: "Mandal Logo-2.png",
-      src: "/Mandal Logo-2.png",
+      label: "logo-2.png",
+      src: "/logo-2.png",
       right: 80,
       top: 4,
       width: 50,
